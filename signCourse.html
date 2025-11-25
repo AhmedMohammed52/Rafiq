@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ------------------------ Font Awesome Link -------------------- -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- ------------------------ Header And Footer Style Link -------------------- -->
+    <link rel="stylesheet" href="css/header-footer.css" />
+
+    <!-- ------------------------- CSS Style Link -------------------- -->
+    <link rel="stylesheet" href="css/SignCourse.css" />
+
+    <title>Rafiq - Sign Up</title>
+  </head>
+
+  <body>
+    <!-- --------------------------- Start Header Section --------------------------- -->
+    <header>
+      <div class="btns">
+        <a href="./login.html">
+          <button type="submit" id="logIn">دخول</button>
+        </a>
+
+        <a href="./signCourse.html">
+          <button type="submit" id="signUp">سجل الان</button>
+        </a>
+      </div>
+
+      <ul class="homeLink">
+        <li>
+          <a href="#footer">تواصل معنا</a>
+        </li>
+
+        <li id="menu-Link">
+          <a href="#">
+            <i class="fa-solid fa-angle-down"></i>
+            مسارات التعلم
+          </a>
+
+          <ul class="dropdown">
+            <li>
+              <a href="./front.html">Front-End Development مسار </a>
+            </li>
+
+            <li>
+              <a href="./back.html">Back-End Development مسار</a>
+            </li>
+
+            <li>
+              <a href="./full.html">Full Stack Development مسار</a>
+            </li>
+
+            <li>
+              <a href="./mobile.html">Mobile App Development مسار</a>
+            </li>
+
+            <li>
+              <a href="./data.html"> Data Analysis مسار </a>
+            </li>
+
+            <li class="it-path">
+              <a href="#">
+                <i class="fa-solid fa-angle-left"></i>
+                IT مسار
+              </a>
+
+              <ul class="dropdown-it-menu">
+                <li>
+                  <a href="./penTest.html">Pentration Testing مسار</a>
+                </li>
+
+                <li>
+                  <a href="./itHelpDesk.html">IT Help Desk مسار</a>
+                </li>
+
+                <li>
+                  <a href="./networking.html">Networking مسار</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="./home.html" class="main">الرئيسيه</a>
+        </li>
+      </ul>
+
+      <div class="logo">
+        <span>رفيق</span>
+      </div>
+    </header>
+
+    <!-- --------------------------- Start Content Section --------------------------- -->
+    <section class="container">
+      <form action="" id="nameForm">
+        <h1 class="title">سجل حسابك الان</h1>
+
+        <label for="EngName">الإسم بالكامل (اللغه الإنجليزيه)</label>
+        <input
+          type="text"
+          placeholder="أدخل إسمك"
+          id="EngName"
+          name="Name"
+          class="input"
+          required
+        />
+
+        <label for="email">البريد الإلكتروني</label>
+        <input
+          type="email"
+          name="Email"
+          id="email"
+          class="input"
+          placeholder="feiceremri3@gmail.com"
+          required
+        />
+
+        <label for="id" dir="rtl">الرقم التعريفي ( ID )</label>
+        <input
+          type="text"
+          name="ID"
+          id="id"
+          class="input"
+          placeholder="أكتب اخر اربعة ارقام في الرقم القومي"
+          maxlength="4"
+          required
+        />
+
+        <label for="phoneNum">رقم الهاتف</label>
+        <input
+          type="tel"
+          name="Phone"
+          id="phoneNum"
+          class="input"
+          placeholder="+20 101234567"
+          required
+        />
+
+        <div class="selectColumn">
+          <div class="selectBox">
+            <label for="nationality">النوع</label>
+            <select name="nationality" id="nationality">
+              <option value="إختر" hidden>إختر</option>
+              <option value="">ذكر</option>
+              <option value="">أنثي</option>
+            </select>
+          </div>
+
+          <div class="selectBox">
+            <label for="acc">العمر</label>
+            <select name="Accommodation" id="acc">
+              <option value="" hidden>اختر الفئة العمرية</option>
+              <option value="under-12">أقل من 12 سنة</option>
+              <option value="12-17">من 12 إلى 17 سنة</option>
+              <option value="18-24">من 18 إلى 24 سنة</option>
+              <option value="25-34">من 25 إلى 34 سنة</option>
+              <option value="35-44">من 35 إلى 44 سنة</option>
+              <option value="45-54">من 45 إلى 54 سنة</option>
+              <option value="55-64">من 55 إلى 64 سنة</option>
+              <option value="65-plus">65 سنة فأكثر</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="selectColumn">
+          <div class="selectBox">
+            <label
+              for="governorate
+            "
+              >المحافظه</label
+            >
+            <select name="" id="governorate">
+              <option value="" hidden>اختر المحافظة</option>
+              <option value="cairo">القاهرة</option>
+              <option value="giza">الجيزة</option>
+              <option value="alexandria">الإسكندرية</option>
+              <option value="qalyubia">القليوبية</option>
+              <option value="dakahlia">الدقهلية</option>
+              <option value="sharqia">الشرقية</option>
+              <option value="gharbia">الغربية</option>
+              <option value="monufia">المنوفية</option>
+              <option value="beheira">البحيرة</option>
+              <option value="ismailia">الإسماعيلية</option>
+              <option value="suez">السويس</option>
+              <option value="port-said">بورسعيد</option>
+              <option value="damietta">دمياط</option>
+              <option value="kafr-elsheikh">كفر الشيخ</option>
+              <option value="fayoum">الفيوم</option>
+              <option value="bani-suef">بني سويف</option>
+              <option value="minya">المنيا</option>
+              <option value="assuit">أسيوط</option>
+              <option value="sohag">سوهاج</option>
+              <option value="qena">قنا</option>
+              <option value="aswan">أسوان</option>
+              <option value="luxor">الأقصر</option>
+              <option value="red-sea">البحر الأحمر</option>
+              <option value="new-valley">الوادي الجديد</option>
+              <option value="north-sinai">شمال سيناء</option>
+              <option value="south-sinai">جنوب سيناء</option>
+              <option value="matruh">مطروح</option>
+            </select>
+          </div>
+
+          <div class="selectBox">
+            <label for="univercity">الجامعه</label>
+            <select name="Univercity" id="us">
+              <option value="" hidden>اختر الجامعة</option>
+              <option value="cairo-university">جامعة القاهرة</option>
+              <option value="ain-shams-university">جامعة عين شمس</option>
+              <option value="alexandria-university">جامعة الإسكندرية</option>
+              <option value="helwan-university">جامعة حلوان</option>
+              <option value="mansoura-university">جامعة المنصورة</option>
+              <option value="zagazig-university">جامعة الزقازيق</option>
+              <option value="assuit-university">جامعة أسيوط</option>
+              <option value="banha-university">جامعة بنها</option>
+              <option value="tanta-university">جامعة طنطا</option>
+              <option value="minia-university">جامعة المنيا</option>
+              <option value="sohag-university">جامعة سوهاج</option>
+              <option value="kafr-elsheikh-university">جامعة كفر الشيخ</option>
+              <option value="fayoum-university">جامعة الفيوم</option>
+              <option value="beni-suef-university">جامعة بني سويف</option>
+              <option value="aswan-university">جامعة أسوان</option>
+              <option value="luxor-university">جامعة الأقصر</option>
+              <option value="suez-canal-university">جامعة قناة السويس</option>
+              <option value="port-said-university">جامعة بورسعيد</option>
+              <option value="damietta-university">جامعة دمياط</option>
+              <option value="south-valley-university">جامعة جنوب الوادي</option>
+              <option value="new-valley-university">جامعة الوادي الجديد</option>
+              <option value="al-azhar-university">جامعة الأزهر</option>
+              <option value="british-university">الجامعة البريطانية</option>
+              <option value="german-university">الجامعة الألمانية</option>
+              <option value="american-university">الجامعة الأمريكية</option>
+              <option value="nile-university">جامعة النيل</option>
+              <option value="misr-international-university">
+                جامعة مصر الدولية
+              </option>
+              <option value="future-university">جامعة المستقبل</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="selectColumn">
+          <div class="selectBox">
+            <label for="acc">الفرقه</label>
+            <select name="Accommodation" id="acc">
+              <option value="" hidden>الفرقه</option>
+              <option value="first-year">الفرقة الأولى</option>
+              <option value="second-year">الفرقة الثانية</option>
+              <option value="third-year">الفرقة الثالثة</option>
+              <option value="fourth-year">الفرقة الرابعة</option>
+              <option value="postgraduate">دراسات عليا</option>
+            </select>
+          </div>
+
+          <div class="selectBox">
+            <label for="collage">الكليه</label>
+            <select name="Collage" id="collage">
+              <option value="" hidden>الكليه</option>
+              <option value="first-year">كليه تكنولوجيا ونظم المعلومات</option>
+              <option value="second-year">كليه الهندسه</option>
+              <option value="third-year">كليه التربيه</option>
+              <option value="fourth-year">كليه العلوم</option>
+              <option value="postgraduate">كليه التجاره</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="path">إختر مسارك</label>
+        <select name="path" id="path" class="input">
+          <option value="إختر" hidden>إختر</option>
+          <option value="Front">Front-End Devlopment</option>
+          <option value="Back">Back-End Development</option>
+          <option value="SullStack">Full-Stack Development</option>
+          <option value="Data">Data Analysis</option>
+          <option value="Mobile">Mobile Application Development</option>
+        </select>
+
+        <label for="password">كلمه المرور</label>
+        <input
+          type="password"
+          name="Password"
+          id="password"
+          class="input"
+          placeholder="**********"
+          required
+        />
+
+        <label for="passwordCofirm">تأكيد كلمه المرور</label>
+        <input
+          type="password"
+          name="Password"
+          id="passwordCofirm"
+          class="input"
+          placeholder="**********"
+          required
+        />
+
+        <div class="resultBox">
+          <p>
+            ادخل علي رابط إختبار الإنجليزي
+            <a href="https://www.efset.org/">من هنا</a>
+          </p>
+
+          <div class="fileBtn">
+            <input type="file" id="result" />
+            <label for="result">رفع النتيجه</label>
+          </div>
+        </div>
+
+        <div class="resultBox">
+          <p>
+            ادخل علي رابط إختبار الرياضيات
+            <a href="https://brilliant.org/">من هنا</a>
+          </p>
+          <div class="fileBtn">
+            <input type="file" id="result" />
+            <label for="result">رفع النتيجه</label>
+          </div>
+        </div>
+
+        <div class="policies">
+          <label for="secondeCheckbox" class="policiLabel"
+            >بالضغط على التسجيل أنا اوافق على شروط الخدمة وسياسة الخصوصية
+          </label>
+          <input type="checkbox" name="Checkbox" id="secondeCheckbox" />
+        </div>
+
+        <input type="submit" value="تسجيل" id="submitBtn" class="input" />
+
+        <div class="orDiv">
+          <div class="line"></div>
+          <span>أو</span>
+          <div class="line"></div>
+        </div>
+
+        <div class="otherMethods">
+          <button>
+            <span>عن طريق جوجل</span>
+            <img src="Images/google.png" alt="google Icon" />
+          </button>
+          <button>
+            <span> عن طريق فيس بوك </span>
+            <img src="Images/facebook.png" alt="Facebook Icon" />
+          </button>
+        </div>
+
+        <p class="span">
+          لديك حساب بالفعل ؟<a href="./login.html">تسجيل الدخول</a>
+        </p>
+      </form>
+    </section>
+
+    <!-- -------------------- Start Footer -------------------- -->
+    <footer id="footer">
+      <p>Made by Rafiq 2024</p>
+
+      <div class="icons">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-solid fa-phone"></i>
+        <i class="fa-regular fa-envelope"></i>
+      </div>
+    </footer>
+  </body>
+</html>

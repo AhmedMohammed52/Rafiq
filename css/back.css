@@ -1,0 +1,343 @@
+@import url("https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Rubik:ital,wght@0,300..900;1,300..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-color-: #008080;
+  --secondary-color-: #004747;
+  --font-color-: #777777;
+  --lable-font-color-: #4d4d4d;
+  --fisrt-language-font-color-: #e76f51;
+  --seconde-language-font-color-: #ffaa47;
+  --third-language-font-color-: #942a00;
+  --fourth-language-font-color-: #80bfbf;
+  --fivth-language-font-color-: #ffcc00;
+  --sixth-language-font-color-: #ff7f50;
+  --seventh-language-font-color-: #004747;
+  --eighth-language-font-color-: #d33c00;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+}
+
+.container {
+  position: relative;
+}
+
+/* ---------------- => Start Title Box Style ---------------- */
+.container .title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  flex-wrap: wrap;
+  height: 350px;
+  width: 100%;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.5)),
+    url(../Images/pathsBg.png) no-repeat center;
+  background-size: cover;
+}
+.title span {
+  color: #fff;
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 767px) {
+  .container .title {
+    height: 100px;
+  }
+  .title span {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+}
+
+/* --------------------------------------------------------------- */
+.summaryBox {
+  display: flex;
+  justify-content: space-between;
+  text-align: end;
+  padding: 50px 80px;
+}
+.summaryBox img {
+  width: 500px;
+  margin-right: 100px;
+  border-radius: 8px;
+}
+.summaryBox .txt span {
+  font-size: 30px;
+  font-weight: normal;
+  color: var(--main-color-);
+}
+.summaryBox .txt p {
+  font-size: 22px;
+  line-height: 1.8;
+  margin-top: 30px;
+  color: var(--font-color-);
+}
+.container .path {
+  background-color: #e6e6e6;
+  width: 100%;
+  padding: 80px;
+  text-align: end;
+}
+.path .subHead {
+  color: var(--main-color-);
+  font-size: 45px;
+}
+.path .plan {
+  padding: 60px;
+  margin-top: 70px;
+  position: relative;
+}
+.path .plan::before {
+  position: absolute;
+  content: "";
+  height: 95%;
+  width: 5px;
+  left: 50%;
+  top: 75px;
+  background-color: #fff;
+  border-radius: 8px;
+}
+.path .plan .language {
+  position: relative;
+  width: 470px;
+  margin-bottom: 50px;
+}
+.pseudo {
+  position: absolute;
+  content: "";
+  top: 0;
+  width: 50px;
+  height: 50px;
+  padding: 3px;
+  border: 5px solid;
+  border-radius: 50%;
+}
+#right .pseudo {
+  left: -110px;
+}
+#left .pseudo {
+  right: -90px;
+}
+.pseudo span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  color: #fff;
+  font-size: 25px;
+  border-radius: 50%;
+}
+.path .plan #right {
+  left: 57%;
+}
+.path .plan #left {
+  left: 7%;
+}
+.plan .span {
+  border-radius: 5px;
+  padding-right: 15px;
+  font-size: 40px;
+  font-weight: 400;
+}
+.plan p {
+  color: var(--font-color-);
+  line-height: 1.6;
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+/* ---------------- first-language Style ---------------------------- */
+.first-language .span {
+  color: var(--fisrt-language-font-color-);
+  border-right: 5px solid var(--fisrt-language-font-color-);
+}
+.first-language .pseudo {
+  border-color: var(--fisrt-language-font-color-);
+}
+.first-language .pseudo span {
+  background-color: var(--fisrt-language-font-color-);
+}
+
+/* ---------------- seconde-language Style ---------------------------- */
+.seconde-language .span {
+  color: var(--seconde-language-font-color-);
+  border-right: 5px solid var(--seconde-language-font-color-);
+}
+.seconde-language .pseudo {
+  border-color: var(--seconde-language-font-color-);
+}
+.seconde-language .pseudo span {
+  background-color: var(--seconde-language-font-color-);
+}
+
+/* ---------------- third-language Style ---------------------------- */
+.third-language .span {
+  color: var(--third-language-font-color-);
+  border-right: 5px solid var(--third-language-font-color-);
+}
+.third-language .pseudo {
+  border-color: var(--third-language-font-color-);
+}
+.third-language .pseudo span {
+  background-color: var(--third-language-font-color-);
+}
+
+/* ---------------- fourth-language Style ---------------------------- */
+.fourth-language .span {
+  color: var(--fourth-language-font-color-);
+  border-right: 5px solid var(--fourth-language-font-color-);
+}
+.fourth-language .pseudo {
+  border-color: var(--fourth-language-font-color-);
+}
+.fourth-language .pseudo span {
+  background-color: var(--fourth-language-font-color-);
+}
+
+/* ---------------- fivth-language Style ---------------------------- */
+.fivth-language .span {
+  color: var(--fivth-language-font-color-);
+  border-right: 5px solid var(--fivth-language-font-color-);
+}
+.fivth-language .pseudo {
+  border-color: var(--fivth-language-font-color-);
+}
+.fivth-language .pseudo span {
+  background-color: var(--fivth-language-font-color-);
+}
+
+/* ---------------- sixth-language Style ---------------------------- */
+.sixth-language .span {
+  color: var(--sixth-language-font-color-);
+  border-right: 5px solid var(--sixth-language-font-color-);
+}
+.sixth-language .pseudo {
+  border-color: var(--sixth-language-font-color-);
+}
+.sixth-language .pseudo span {
+  background-color: var(--sixth-language-font-color-);
+}
+
+/* ---------------- seventh-language Style ---------------------------- */
+.seventh-language .span {
+  color: var(--seventh-language-font-color-);
+  border-right: 5px solid var(--seventh-language-font-color-);
+}
+.seventh-language .pseudo {
+  border-color: var(--seventh-language-font-color-);
+}
+.seventh-language .pseudo span {
+  background-color: var(--seventh-language-font-color-);
+}
+
+@media (max-width: 767px) {
+  .summaryBox {
+    display: flex;
+    justify-content: space-between;
+    text-align: end;
+    padding: 25px 15px;
+  }
+  .summaryBox img {
+    width: 130px;
+    height: 120px;
+    margin: 30px 10px 0 0;
+    border-radius: 4px;
+  }
+  .summaryBox .txt span {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+  .summaryBox .txt p {
+    font-size: 10px;
+    line-height: 1.4;
+    margin-top: 10px;
+  }
+
+  .container .path {
+    width: 100%;
+    padding: 30px 0;
+    text-align: center;
+  }
+  .path .subHead {
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+  }
+  .path .plan {
+    padding: 18px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align: end;
+  }
+  .path .plan::after {
+    position: absolute;
+    content: "";
+    height: 100%;
+    width: 3px;
+    background-color: #fff;
+    right: 20px;
+    top: 15px;
+  }
+  .path .plan::before {
+    position: relative;
+  }
+  .path .plan .language {
+    position: relative;
+    width: 80%;
+  }
+  .pseudo {
+    position: absolute;
+    content: "";
+    top: -5px;
+    width: 30px;
+    height: 30px;
+    padding: 1px;
+    border: 3px solid;
+    border-radius: 50%;
+    z-index: 999;
+  }
+  #right .pseudo {
+    left: 106%;
+  }
+  #left .pseudo {
+    left: 106%;
+  }
+  .pseudo span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    border-radius: 50%;
+  }
+  .path .plan #right,
+  .path .plan #left {
+    left: 0;
+  }
+  .plan .span {
+    border-radius: 5px;
+    padding-right: 15px;
+    font-size: 20px;
+    font-weight: 500;
+    border-width: 3px;
+  }
+  .plan p {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 10px;
+  }
+}

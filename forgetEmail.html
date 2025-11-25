@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ------------------------ Font Awesome Link -------------------- -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- ------------------------ Header And Footer Style Link -------------------- -->
+    <link rel="stylesheet" href="./css/header-footer.css" />
+    <!-- ---------------------- CSS Style Link -------------------- -->
+    <link rel="stylesheet" href="./css/forgetEmail.css" />
+
+    <title>Rafiq - Forget Password</title>
+  </head>
+  <body>
+    <!-- --------------------------- Start Header Section --------------------------- -->
+    <header>
+      <div class="btns">
+        <a href="./login.html">
+          <button type="submit" id="logIn">دخول</button>
+        </a>
+
+        <a href="./signCourse.html">
+          <button type="submit" id="signUp">سجل الان</button>
+        </a>
+      </div>
+
+      <ul class="homeLink">
+        <li>
+          <a href="#footer">تواصل معنا</a>
+        </li>
+
+        <li id="menu-Link">
+          <a href="#">
+            <i class="fa-solid fa-angle-down"></i>
+            مسارات التعلم
+          </a>
+
+          <ul class="dropdown">
+            <li>
+              <a href="./front.html">Front-End Development مسار </a>
+            </li>
+
+            <li>
+              <a href="./back.html">Back-End Development مسار</a>
+            </li>
+
+            <li>
+              <a href="./full.html">Full Stack Development مسار</a>
+            </li>
+
+            <li>
+              <a href="./mobile.html">Mobile App Development مسار</a>
+            </li>
+
+            <li>
+              <a href="./data.html"> Data Analysis مسار </a>
+            </li>
+
+            <li class="it-path">
+              <a href="#">
+                <i class="fa-solid fa-angle-left"></i>
+                IT مسار
+              </a>
+
+              <ul class="dropdown-it-menu">
+                <li>
+                  <a href="./penTest.html">Pentration Testing مسار</a>
+                </li>
+
+                <li>
+                  <a href="./itHelpDesk.html">IT Help Desk مسار</a>
+                </li>
+
+                <li>
+                  <a href="./networking.html">Networking مسار</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="./home.html" class="main">الرئيسيه</a>
+        </li>
+      </ul>
+
+      <div class="logo">
+        <span>رفيق</span>
+      </div>
+    </header>
+
+    <!-- --------------------------- Start Content Section --------------------------- -->
+    <section class="container">
+      <form action="">
+        <h1 class="title">هل نسيت كلمة المرور</h1>
+
+        <label for="email">البريد الإلكتروني</label>
+        <input
+          type="email"
+          name="email"
+          id="email"
+          class="input"
+          placeholder="feiceremri3@gmail.com"
+        />
+
+        <a href="./forget.html">
+          <input
+            type="button"
+            value="إرسال البريد الإلكتروني"
+            id="submitBtn"
+            class="input"
+          />
+        </a>
+
+        <div class="link">
+          <a href="./login.html">الرجوع لتسجيل الدخول</a>
+        </div>
+      </form>
+    </section>
+
+    <!-- -------------------- Start Footer -------------------- -->
+    <footer>
+      <p>Made by Rafiq 2024</p>
+      <div class="icons">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-solid fa-phone"></i>
+        <i class="fa-regular fa-envelope"></i>
+      </div>
+    </footer>
+  </body>
+</html>
